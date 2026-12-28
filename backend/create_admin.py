@@ -43,7 +43,7 @@ def main():
         db.add(user)
         db.commit()
         db.refresh(user)
-        print(f"Created admin user id={user.id} username={username} password={password}")
+        print(f"Created admin user id={user.id} username={username}")
     finally:
         db.close()
 
