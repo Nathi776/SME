@@ -173,6 +173,24 @@ Lender routes:
 Admin routes:
 *   `/admin/dashboard` — Verification document review queue
 
+## Live Demo Account
+
+The live SME demo account has been provisioned and tested. Sign in directly; this account does not need the email-code registration step.
+
+| Field | Value |
+| :--- | :--- |
+| Username | `demo_sme` |
+| Password | `DemoSME2026` |
+| Email | `demo.sme@example.org` |
+| Business | Thabo Nkosi Trading (Pty) Ltd |
+| Industry | Retail |
+| Annual revenue | R150,000 |
+| Years active | 2 |
+| Location | Sandton, Gauteng |
+| Sample statement | [synthetic_bank_statement.pdf](./synthetic_bank_statement.pdf) |
+
+This is a shared public demo account with fictional data. Do not use its password for any other account or store real customer data in it.
+
 ## API Documentation
 
 Full API documentation is available at http://127.0.0.1:8000/docs (Swagger UI) and http://127.0.0.1:8000/redoc (ReDoc) when the backend is running. See API_DOCUMENTATION.md for the external API specification.
